@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+    /* Fontes */
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+    /* Cores (o prefixo --color- é obrigatório para gerar classes) */
+    --color-primary: #37352F;       /* Preto suave (text-primary / bg-primary) */
+    --color-secondary: #787774;     /* Cinza médio (text-secondary) */
+    --color-tertiary: #9B9A97;      /* Cinza claro (text-tertiary) */
+    --color-surface: #FFFFFF;       /* Fundo branco (bg-surface) */
+    --color-border: #E9E9E7;        /* Cor de borda (border-border) */
+    
+    /* Opcional: fundo off-white para cards/destaques */
+    --color-muted: #FBFBFA;         /* bg-muted */
+}
+
+/* Variáveis CSS globais (opcional, para uso em CSS puro) */
+:root {
+    --font-main: var(--font-sans);
+    --text-primary: var(--color-primary);
+    --text-secondary: var(--color-secondary);
+    --text-tertiary: var(--color-tertiary);
+    --bg-primary: var(--color-surface);
+    --border-primary: var(--color-border);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-sans);
+    color: var(--color-primary);
+    background-color: var(--color-surface);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--color-primary);
+}
+
+h2 {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--color-primary);
+}
+
+p {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--color-secondary);
+}

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifolio v1</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header
+        class="w-full max-w-4xl h-14 mx-auto border border-[#E9E9E7] rounded-xl sticky top-5 z-999 bg-white/30 backdrop-blur-md">
+        <nav class="w-full h-full inline-flex px-6 justify-between items-center">
+
+            <a href="/">
+                <h2>N4n</h2>
+            </a>
+
+            <ul class="inline-flex gap-6 list-none">
+                <li>
+                    <a href="#about"
+                        class="relative inline-block after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-purple-400 after:transition-all after:duration-300 hover:after:w-full">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#work-experience"
+                        class="relative inline-block after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-purple-400 after:transition-all after:duration-300 hover:after:w-full">
+                        Work Experience
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#education"
+                        class="relative inline-block after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-purple-400 after:transition-all after:duration-300 hover:after:w-full">
+                        Education
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main class="w-screen min-h-screen mt-20 p-4 md:p-12 flex flex-col justify-start items-center gap-20">
+        <section class="w-full max-w-4xl" id="about">
+
+            <h1>Portfolio</h1>
+
+            <div class="block md:inline-flex gap-4 mt-8">
+
+                <div class="flex-1 mt-4">
+                    <h2>Hello, I'm Natan.</h2>
+
+                    <p class="mt-5">
+                        I'm a certified expert in Notion, helping busy people like you be more organized and productive.
+                    </p>
+
+                    <p class="mt-5">
+                        I design and optimize Notion templates to be clutter-free, so you can focus on what's important
+                        and get things done.
+                    </p>
+
+                    <div class="inline-flex gap-4 mt-5">
+                        <button class="cursor-pointer hover:-translate-y-1 duration-200 transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="currentColor" fill-rule="evenodd"
+                                    d="M23 9.1774L23 17C23 19.2091 21.2091 21 19 21L5 21C2.7909 21 1 19.2091 1 17L1 9.1774C1 8.6251 1.4477 8.1774 2 8.1774C2.135 8.1774 2.2685 8.2047 2.3926 8.2577L10.8263 11.8879C11.1812 12.0995 11.5868 12.2113 12 12.2113C12.4132 12.2113 12.8188 12.0995 13.1737 11.8879L21.6074 8.2577C21.7315 8.2047 21.865 8.1774 22 8.1774C22.5523 8.1774 23 8.6251 23 9.1774ZM1.527 5.0142C2.2393 3.7681 3.5647 2.9994 5 3L19 3C20.4353 2.9994 21.7607 3.7681 22.473 5.0142C22.4734 5.0258 22.4736 5.0373 22.4736 5.0489C22.4736 5.4462 22.2386 5.8058 21.8747 5.9653L12.3117 10.0815C12.2561 10.1054 12.2028 10.1344 12.1524 10.168C12.1066 10.1963 12.0538 10.2113 12 10.2113C11.9462 10.2113 11.8934 10.1963 11.8476 10.168C11.7972 10.1344 11.7439 10.1054 11.6883 10.0815L2.1253 5.9653C1.7614 5.8058 1.5264 5.4462 1.5264 5.0489C1.5264 5.0373 1.5266 5.0257 1.527 5.0142Z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </button>
+
+                        <button class="cursor-pointer hover:-translate-y-1 duration-200 transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2">
+                                    <path fill="currentColor" fill-rule="evenodd"
+                                        d="M14 1C14.2652 1 14.5195 1.1054 14.707 1.293L20.707 7.293C20.8946 7.4805 21 7.7348 21 8V11C21 11.5523 20.5523 12 20 12H4C3.4477 12 3 11.5523 3 11V6C3 3.2386 5.2386 1 8 1H14ZM14 5C14 6.6568 15.3431 8 17 8L18.5858 8L14 3.4142L14 5Z"
+                                        clip-rule="evenodd" stroke="none" />
+                                    <path stroke-width="1.5"
+                                        d="M2.75 22.25L2.75 15.25L4.553 15.25C5.6741 15.25 6.5829 16.1589 6.5829 17.28C6.5829 18.4011 5.6741 19.31 4.553 19.31L2.75 19.31M10.0829 15.25L11.9995 15.25C13.058 15.25 13.9161 16.1081 13.9161 17.1667L13.9161 20.3333C13.9161 21.3919 13.058 22.25 11.9995 22.25L10.0829 22.25ZM21.25 15.25L17.4167 15.25L17.4167 22.25M17.4167 18.75L20.4837 18.75" />
+                                </g>
+                            </svg>
+                        </button>
+
+                        <button class="cursor-pointer hover:-translate-y-1 duration-200 transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 1000 1000">
+                                <path d="M0 0h1000v1000H0z" fill="none" />
+                                <path fill="currentColor"
+                                    d="M196.064.25C88.347.25.187 88.408.187 196.127v607.841c0 107.717 88.158 195.845 195.877 195.845h607.841c107.718 0 195.845-88.127 195.845-195.845V196.127C999.75 88.41 911.623.25 803.905.25zm49.266 164.948c51.648 0 83.461 33.906 84.443 78.475c0 43.585-32.797 78.444-85.442 78.444h-.969c-50.665 0-83.412-34.857-83.412-78.444c0-44.568 33.738-78.475 85.379-78.475zm445.08 208.31c99.329 0 173.79 64.922 173.79 204.436v260.449H713.247V595.406c0-61.06-21.847-102.718-76.476-102.718c-41.704 0-66.562 28.078-77.476 55.202c-3.987 9.704-4.967 23.257-4.967 36.832v253.671H403.375s1.981-411.613 0-454.233h150.984v64.324c20.06-30.95 55.942-74.977 136.051-74.977zm-521.556 10.685h150.953v454.202H168.854z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="w-1/3 aspect-square border border-[#E9E9E7] rounded-lg p-2">
+                    <img src="src/assets/profile.png" class="rounded-md" alt="profile_picture">
+                </div>
+            </div>
+
+        </section>
+
+        <section class="w-full max-w-4xl" id="education">
+
+            <h2>Skills</h2>
+
+            <ul class="mt-5 space-y-2">
+
+
+            </ul>
+
+        </section>
+
+        <section class="w-full max-w-4xl" id="work-experience">
+
+            <h2>Work Experience</h2>
+
+            <ul class="mt-6 space-y-8">
+
+                <!-- Item 1: Senac RS - Auxiliar Administrativo I -->
+                <li class="flex gap-6">
+                    <!-- Timeline -->
+                    <div class="w-6 flex flex-col items-center gap-2 shrink-0">
+                        <div class="text-white rounded-full size-10 flex items-center justify-center text-xs font-bold">
+                            <img src="src/assets/senac-logo.webp" alt="Senac Logo">
+
+                        </div>
+                        <div class="w-[2px] flex-1 bg-[#E9E9E7]"></div>
+                    </div>
+
+                    <!-- Detalhes -->
+                    <div class="flex-1 pb-2">
+                        <span class="text-sm font-medium text-[#9B9A97]">Aug 2026 - Present</span>
+                        <h3 class="text-lg font-semibold text-[#37352F] mt-1">Administrative Assistant I – IT & Asset
+                            Facilitator</h3>
+                        <p class="text-sm font-medium text-[#787774] mb-2">Senac RS · São Leopoldo, RS</p>
+
+                        <ul class="list-disc pl-4 text-sm text-[#787774] space-y-1.5 marker:text-[#9B9A97]">
+                            <li><strong class="text-[#37352F] font-medium">IT Infrastructure & Support:</strong> Prepare
+                                and format computers and notebooks using Clonezilla and Ventoy images, standardize
+                                devices, update drivers, install academic software, and handle hardware/software tickets
+                                (projectors, screens, mobile devices, printers).</li>
+                            <li><strong class="text-[#37352F] font-medium">Network & Device Management:</strong> Build
+                                physical network infrastructure (keystone jacks, cabling) and manage devices/licenses
+                                via Microsoft Intune and Entra ID.</li>
+                            <li><strong class="text-[#37352F] font-medium">Asset Control (SISPRO):</strong> Oversee and
+                                monitor the unit's asset inventory, conduct periodic audits, generate reports and
+                                identification labels, and issue transport guides for logistics between units.</li>
+                        </ul>
+                    </div>
+                </li>
+
+                <!-- Item 2: Senac RS - Estagiário Nível Superior -->
+                <li class="flex gap-6">
+                    <div class="w-6 flex flex-col items-center gap-2 shrink-0">
+                        <div class="text-white rounded-full size-10 flex items-center justify-center text-xs font-bold">
+                            <img src="src/assets/senac-logo.webp" alt="Senac Logo">
+                        </div>
+                        <div class="w-[2px] flex-1 bg-[#E9E9E7]"></div>
+                    </div>
+
+                    <div class="flex-1 pb-2">
+                        <span class="text-sm font-medium text-[#9B9A97]">Dec 2025 - Aug 2026</span>
+                        <h3 class="text-lg font-semibold text-[#37352F] mt-1">IT Intern – Higher Education Level</h3>
+                        <p class="text-sm font-medium text-[#787774] mb-2">Senac RS · São Leopoldo, RS</p>
+
+                        <ul class="list-disc pl-4 text-sm text-[#787774] space-y-1.5 marker:text-[#9B9A97]">
+                            <li>Assisted in identifying and executing administrative routines, supporting spreadsheet
+                                control and updates.</li>
+                            <li>Provided support in notebook configuration, as well as inventory organization and
+                                logistics.</li>
+                        </ul>
+                    </div>
+                </li>
+
+                <!-- Item 3: Senac RS - Estagiário Nível Técnico -->
+                <li class="flex gap-6">
+                    <div class="w-6 flex flex-col items-center gap-2 shrink-0">
+                        <div class="text-white rounded-full size-10 flex items-center justify-center text-xs font-bold">
+                            <img src="src/assets/senac-logo.webp" alt="Senac Logo">
+                        </div>
+                        <div class="w-[2px] flex-1 bg-[#E9E9E7]"></div>
+                    </div>
+
+                    <div class="flex-1 pb-2">
+                        <span class="text-sm font-medium text-[#9B9A97]">May 2025 - Nov 2025</span>
+                        <h3 class="text-lg font-semibold text-[#37352F] mt-1">IT Intern – Technical Level</h3>
+                        <p class="text-sm font-medium text-[#787774] mb-2">Senac RS · São Leopoldo, RS</p>
+                        <p class="text-sm text-[#787774]">Technical support and administrative assistance in IT
+                            operations.</p>
+                    </div>
+                </li>
+
+                <!-- Item 4: RGE - Jovem Aprendiz -->
+                <li class="flex gap-6">
+                    <div class="w-6 flex flex-col items-center gap-2 shrink-0">
+                        <div class="text-white rounded-full size-10 flex items-center justify-center text-xs font-bold">
+                            <img src="src/assets/cpfl-rge-logo.png" alt="CPFL-RGE Logo ">
+                        </div>
+                        <div class="w-[2px] flex-1 bg-[#E9E9E7]"></div>
+                        <div class="w-full h-[2px] bg-[#E9E9E7]"></div>
+                    </div>
+
+                    <div class="flex-1 pb-2">
+                        <span class="text-sm font-medium text-[#9B9A97]">Oct 2023 - Oct 2025</span>
+                        <h3 class="text-lg font-semibold text-[#37352F] mt-1">Administrative Apprentice</h3>
+                        <p class="text-sm font-medium text-[#787774] mb-2">Rio Grande Energia (RGE) · São Leopoldo, RS
+                        </p>
+
+                        <ul class="list-disc pl-4 text-sm text-[#787774] space-y-1.5 marker:text-[#9B9A97]">
+                            <li>Daily follow-up with field teams, service note import, service reports, invoice entry,
+                                and complaint reports.</li>
+                            <li>Administrative activities to support operational routines.</li>
+                        </ul>
+                    </div>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <section class="w-full max-w-4xl " id="education">
+
+            <h2>Education</h2>
+
+            <section class="flex flex-col md:flex-row flex-wrap gap-4 justify-start mt-5">
+
+                <!-- Estácio -->
+                <div
+                    class="w-full md:max-w-2xs hover:bg-[#FBFBFA] border border-[#E9E9E7]  transition-all duration-300 min-h-42 flex flex-col p-4 rounded-lg">
+                    <div class="my-2">
+                        <img class="h-8" src="src/assets/estacio-logo.png" alt="">
+                    </div>
+                    <span class="text-sm font-light">2025 - Present</span>
+                    <h3 class="text-md font-bold">Associate Degree in Systems Analysis and Development</h3>
+                    <span class="text-sm font-">Estácio</span>
+                </div>
+
+                <!-- Senac -->
+                <div
+                    class="w-full md:max-w-2xs hover:bg-[#FBFBFA] border border-[#E9E9E7] transition-all duration-300 min-h-42 flex flex-col p-4 rounded-lg">
+                    <div class="my-2">
+                        <img class="h-8" src="src/assets/senac-logo.webp" alt="">
+                    </div>
+                    <span class="text-sm font-light">Mar 2024 - Feb 2026</span>
+                    <h3 class="text-md font-bold">Bilingual Technical Degree in Systems Development</h3>
+                    <span class="text-sm font-">Senac · São Leopoldo, RS</span>
+                </div>
+
+                <!-- Villa Lobos -->
+                <div
+                    class="w-full md:max-w-2xs hover:bg-[#FBFBFA] border border-[#E9E9E7]  transition-all duration-300 min-h-42 flex flex-col p-4 rounded-lg">
+                    <div class="size-10">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24">
+                            <path d="M0 0h24v24H0z" fill="none" />
+                            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="2">
+                                <path fill="currentColor"
+                                    d="M12.9646 4.1593L21.643 7.1062C22.4543 7.3817 23 8.1433 23 9C23 9.8567 22.4543 10.6183 21.643 10.8938L12.9646 13.8407C12.6539 13.9462 12.3281 14 12 14C11.6719 14 11.3461 13.9462 11.0354 13.8407L2.357 10.8938C1.5457 10.6183 1 9.8567 1 9C1 8.1433 1.5457 7.3817 2.357 7.1062L11.0354 4.1593C11.3461 4.0538 11.6719 4 12 4C12.3281 4 12.6539 4.0538 12.9646 4.1593Z"
+                                    stroke="none" />
+                                <path
+                                    d="M6 11.0748L6 15.7967C6 16.4679 6.3367 17.0944 6.8966 17.4647C8.4102 18.4661 10.1851 19 12 19C13.8149 19 15.5898 18.4661 17.1034 17.4647C17.6633 17.0944 18 16.4679 18 15.7967L18 11.0748M2 9L2 15" />
+                            </g>
+                        </svg>
+                    </div>
+                    <span class="text-sm font-light">Feb 2021 - Dec 2023</span>
+                    <h3 class="text-md font-bold">High School Diploma</h3>
+                    <span class="text-sm font-">E.E.E.M. Villa Lobos · São Leopoldo, RS</span>
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+</body>
+
+</html>
