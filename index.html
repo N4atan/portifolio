@@ -4,16 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio v1</title>
+    <title>Portifolio</title>
 
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <link rel="stylesheet" href="style.css">
+
+    <script src="https://kit.fontawesome.com/30f143b5e5.js" crossorigin="anonymous"></script>
+
 </head>
 
 <body>
     <header
-        class="w-full max-w-4xl h-14 mx-auto border border-[#E9E9E7] rounded-xl sticky top-5 z-999 bg-white/30 backdrop-blur-md">
+        class="w-full max-w-4xl h-14 mx-auto border border-[#E9E9E7] rounded-xl sticky top-0 md:top-5 z-999 bg-white/30 backdrop-blur-md">
         <nav class="w-full h-full inline-flex px-6 justify-between items-center">
 
             <a href="/">
@@ -47,6 +50,7 @@
     </header>
 
     <main class="w-screen min-h-screen mt-20 p-4 md:p-12 flex flex-col justify-start items-center gap-20">
+
         <section class="w-full max-w-4xl" id="about">
 
             <h1>Portfolio</h1>
@@ -106,13 +110,155 @@
 
         </section>
 
-        <section class="w-full max-w-4xl" id="education">
+        <section class="w-full max-w-4xl" id="skills">
 
             <h2>Skills</h2>
 
-            <ul class="mt-5 space-y-2">
+            <ul class="mt-5 space-y-2 max-w-lg mx-auto ">
+                <li class="w-full inline-flex">
+                    <div class="w-1/2">
+                        <span class="text-[#37352F]">Development:</span>
+                    </div>
 
+                    <ul class="flex-1 flex flex-wrap gap-x-3">
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=html" alt="HTML" class="w-4 h-4">
+                            HTML,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=css" alt="CSS" class="w-4 h-4">
+                            CSS,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" class="w-4 h-4">
+                            JavaScript,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" class="w-4 h-4">
+                            TypeScript,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=react" alt="React" class="w-4 h-4">
+                            React,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind" class="w-4 h-4">
+                            Tailwind,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=nodejs" alt="NodeJS" class="w-4 h-4">
+                            NodeJS,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=express" alt="Express" class="w-4 h-4">
+                            Express,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=java" alt="Java" class="w-4 h-4">
+                            Java
+                        </li>
+                    </ul>
+                </li>
 
+                <li class="w-full inline-flex">
+                    <div class="w-1/2">
+                        <span class="text-[#37352F]">Design Tools:</span>
+                    </div>
+
+                    <ul class="flex-1 flex flex-wrap gap-x-3">
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=figma" alt="Figma" class="w-4 h-4">
+                            Figma
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="w-full inline-flex">
+                    <div class="w-1/2">
+                        <span class="text-[#37352F]">Enterprise Softwares:</span>
+                    </div>
+
+                    <ul class="flex-1 flex flex-wrap gap-x-3">
+                        <li class="inline-flex items-center gap-1">
+                            <i class="fa-solid fa-bolt text-[#37352F]"></i>
+                            Power Automate,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <i class="fa-solid fa-mobile-screen text-[#37352F]"></i>
+                            Power Apps,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <i class="fa-solid fa-shield-halved text-[#37352F]"></i>
+                            Microsoft Intune,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <i class="fa-solid fa-id-card text-[#37352F]"></i>
+                            Entra ID,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <i class="fa-solid fa-boxes-stacked text-[#37352F]"></i>
+                            SISPRO,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <i class="fa-solid fa-file-excel text-[#37352F]"></i>
+                            Office Suite
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="w-full inline-flex">
+                    <div class="w-1/2">
+                        <span class="text-[#37352F]">Databases & ORM:</span>
+                    </div>
+
+                    <ul class="flex-1 flex flex-wrap gap-x-3">
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" class="w-4 h-4">
+                            MySQL,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=sqlite" alt="MySQL" class="w-4 h-4">
+                            SQLite,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" class="w-4 h-4">
+                            Firebase,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=supabase" alt="Firebase" class="w-4 h-4">
+                            Supabase,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <i class="fa-solid fa-diagram-project text-[#37352F]"></i>
+                            TypeORM,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" class="w-4 h-4">
+                            Prisma
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="w-full inline-flex">
+                    <div class="w-1/2">
+                        <span class="text-[#37352F]">Tools & Practices:</span>
+                    </div>
+
+                    <ul class="flex-1 flex flex-wrap gap-x-3 ">
+                        <li class="inline-flex items-center gap-1">
+                            <img src="https://skillicons.dev/icons?i=git" alt="Git" class="w-4 h-4">
+                            Git,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <i class="fa-solid fa-arrows-rotate text-[#37352F]"></i>
+                            Scrum,
+                        </li>
+                        <li class="inline-flex items-center gap-1">
+                            <i class="fa-solid fa-table-columns text-[#37352F]"></i>
+                            Kanban
+                        </li>
+                    </ul>
+                </li>
             </ul>
 
         </section>
